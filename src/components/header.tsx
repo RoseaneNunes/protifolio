@@ -3,9 +3,9 @@ import iconButton from "../../public/iconButton.svg";
 
 export function Header() {
   return (
-    <section className="z-10 absolute left-35 top-0  h-[500px]">
+    <section className=" absolute left-35 z-20 top-0  h-[500px]">
       
-      <div className="relative group w-[92px] h-[10%] bg-red-800 animate-[growDownToUp_1s_ease-in-out_none]  hover:animate-[growUpToDown_1s_ease-in-out_forwards] flex justify-center">
+      <div className="relative group w-[92px]  h-[10%] bg-red-800 animate-[growDownToUp_1s_ease-in-out_none]  hover:animate-[growUpToDown_1s_ease-in-out_forwards] flex justify-center">
         <div className="opacity-0 group-hover:animate-[appear_1s_ease-in-out_forwards] h-20  absolute bottom-10">
           <Image src={iconButton} alt="fundo"/>
         </div>
